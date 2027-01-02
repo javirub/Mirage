@@ -11,7 +11,7 @@
     "check": "bun run typecheck && bun run test"
   },
   "dependencies": {
-    "hono": "^4.13.5",
+    "hono": "^5.0.0",
     "parse5": "^8.0.1",
     "undici": "^8.10.1"
   },
